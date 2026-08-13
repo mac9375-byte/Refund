@@ -1,0 +1,18 @@
+# Dependencies and generated files
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local financial source files: do not publish
+*.xlsx
+*.xls
+*.csv
+
+# Local editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Local backups created during development
+*.bak
